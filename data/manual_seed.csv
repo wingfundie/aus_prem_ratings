@@ -1,0 +1,32 @@
+date,state,premier,party,pollster,publisher,sample_size,approval_pct,disapproval_pct,net_approval,preferred_premier_pct,source_url,notes
+2021-09-01,NSW,Gladys Berejiklian,LIB,Newspoll,The Australian,,56,40,16,,https://theconversation.com/coalition-still-well-ahead-in-nsw-poll-newspoll-premiers-ratings-and-wa-upper-house-electoral-reforms-168259,Newspoll premier batch Sept 2021
+2021-09-01,VIC,Daniel Andrews,ALP,Newspoll,The Australian,,64,35,29,,https://theconversation.com/coalition-still-well-ahead-in-nsw-poll-newspoll-premiers-ratings-and-wa-upper-house-electoral-reforms-168259,Newspoll premier batch Sept 2021
+2021-09-01,QLD,Annastacia Palaszczuk,ALP,Newspoll,The Australian,,57,38,19,,https://theconversation.com/coalition-still-well-ahead-in-nsw-poll-newspoll-premiers-ratings-and-wa-upper-house-electoral-reforms-168259,Newspoll premier batch Sept 2021
+2020-04-28,NSW,Gladys Berejiklian,LIB,Newspoll,The Australian,,69,22,46,,https://kevinbonham.blogspot.com/2020/04/newspoll-off-scale-leader-ratings.html,COVID-era Newspoll batch April 2020
+2020-04-28,VIC,Daniel Andrews,ALP,Newspoll,The Australian,,58,36,22,,https://kevinbonham.blogspot.com/2020/04/newspoll-off-scale-leader-ratings.html,COVID-era Newspoll batch April 2020
+2020-04-28,QLD,Annastacia Palaszczuk,ALP,Newspoll,The Australian,,51,43,8,,https://kevinbonham.blogspot.com/2020/04/newspoll-off-scale-leader-ratings.html,COVID-era Newspoll batch April 2020
+2020-04-28,WA,Mark McGowan,ALP,Newspoll,The Australian,,89,8,81,,https://kevinbonham.blogspot.com/2020/04/newspoll-off-scale-leader-ratings.html,COVID-era Newspoll batch April 2020
+2020-04-28,SA,Steven Marshall,LIB,Newspoll,The Australian,,67,25,42,,https://kevinbonham.blogspot.com/2020/04/newspoll-off-scale-leader-ratings.html,COVID-era Newspoll batch April 2020
+2020-04-28,TAS,Peter Gutwein,LIB,Newspoll,The Australian,,81,9,72,,https://kevinbonham.blogspot.com/2020/04/newspoll-off-scale-leader-ratings.html,COVID-era Newspoll batch April 2020
+2020-06-30,NSW,Gladys Berejiklian,LIB,Newspoll,The Australian,,68,26,42,,https://kevinbonham.blogspot.com/2020/06/newspoll-another-batch-of-off-scale.html,COVID-era Newspoll batch June 2020
+2020-06-30,VIC,Daniel Andrews,ALP,Newspoll,The Australian,,67,27,40,,https://kevinbonham.blogspot.com/2020/06/newspoll-another-batch-of-off-scale.html,COVID-era Newspoll batch June 2020
+2020-06-30,QLD,Annastacia Palaszczuk,ALP,Newspoll,The Australian,,59,35,24,,https://kevinbonham.blogspot.com/2020/06/newspoll-another-batch-of-off-scale.html,COVID-era Newspoll batch June 2020
+2020-06-30,WA,Mark McGowan,ALP,Newspoll,The Australian,,88,9,79,,https://kevinbonham.blogspot.com/2020/06/newspoll-another-batch-of-off-scale.html,COVID-era Newspoll batch June 2020
+2020-06-30,SA,Steven Marshall,LIB,Newspoll,The Australian,,72,20,52,,https://kevinbonham.blogspot.com/2020/06/newspoll-another-batch-of-off-scale.html,COVID-era Newspoll batch June 2020
+2020-06-30,TAS,Peter Gutwein,LIB,Newspoll,The Australian,,90,8,82,,https://kevinbonham.blogspot.com/2020/06/newspoll-another-batch-of-off-scale.html,COVID-era Newspoll batch June 2020
+2020-10-19,NSW,Gladys Berejiklian,LIB,Essential Research,Essential Vision,,67,,,,https://essentialvision.com.au/performance-of-state-premiers,Essential premier ratings Oct 2020
+2020-10-19,VIC,Daniel Andrews,ALP,Essential Research,Essential Vision,,54,40,14,,https://essentialvision.com.au/performance-of-state-premiers,Essential premier ratings Oct 2020 - lowest of all premiers
+2020-10-19,QLD,Annastacia Palaszczuk,ALP,Essential Research,Essential Vision,,62,,,,https://essentialvision.com.au/performance-of-state-premiers,Essential premier ratings Oct 2020
+2020-10-19,WA,Mark McGowan,ALP,Essential Research,Essential Vision,,84,7,77,,https://essentialvision.com.au/performance-of-state-premiers,Essential premier ratings Oct 2020 - highest of all premiers
+2025-07-01,VIC,Jacinta Allan,ALP,Newspoll,The Australian,,30,64,-34,,https://www.pollbludger.net/category/victorian-politics/,Allan 30-64 satisfied-dissatisfied. VIC Newspoll June 2025
+2025-11-20,VIC,Jacinta Allan,ALP,Freshwater Strategy,Herald Sun,1217,,,,,https://www.pollbludger.net/2025/11/18/victoria-liberal-leadership-change-and-freshwater-strategy-poll/,Battin leading Allan on preferred premier before Wilson took over
+2025-11-21,VIC,Jacinta Allan,ALP,Newspoll,The Australian,1030,26,68,-42,,https://www.pollbludger.net/category/victorian-politics/,Post Liberal leadership change to Jess Wilson
+2025-10-22,SA,Peter Malinauskas,ALP,DemosAU,InDaily,,,,,,58,https://www.pollbludger.net/2025/10/22/demosau-66-34-to-labor-in-south-australia/,49% positive 14% negative. Leads Tarzia 58-19 preferred premier
+2026-01-22,NSW,Chris Minns,ALP,Resolve Strategic,SMH,,,,25,,https://www.pollbludger.net/2026/01/22/resolve-strategic-labor-37-coalition-27-greens-10-in-new-south-wales/,Net likeability +25. Minns leads Sloane 40-18 as preferred premier
+2026-02-01,VIC,Jacinta Allan,ALP,DemosAU,Various,1274,,53,-37,,https://theconversation.com/the-coalition-leads-in-victorian-demosau-poll-with-one-nation-posting-21-support-275791,16% positive 53% negative = net -37
+2026-02-23,VIC,Jacinta Allan,ALP,Freshwater Strategy,Herald Sun,1030,,,-33,,https://www.pollbludger.net/2026/03/04/freshwater-strategy-labor-28-coalition-27-one-nation-23-greens-13-in-victoria/,Net approval -33. Wilson +15
+2026-03-10,NSW,Chris Minns,ALP,DemosAU,Daily Telegraph,1032,,17,21,,https://theconversation.com/two-victorian-polls-have-one-nation-at-23-24-but-differ-on-which-party-is-in-the-lead-277331,38% positive 17% negative = net +21. Leads Sloane 48-24
+2026-03-21,SA,Peter Malinauskas,ALP,Newspoll,The Australian,1048,65,31,34,,https://www.pollbludger.net/,SA election campaign polling. Leads 64-22 on preferred premier
+2026-03-21,SA,Peter Malinauskas,ALP,DemosAU,InDaily,1242,,20,,49,https://www.pollbludger.net/,49% positive 20% negative. Leads Hurn 56-21 preferred premier
+2026-03-24,VIC,Jacinta Allan,ALP,Freshwater Strategy,Herald Sun,1062,,,-32,,https://www.pollbludger.net/2026/03/24/freshwater-strategy-52-48-to-coalition-in-victoria/,Wilson +18. Wilson leads 47-31 preferred premier
+2026-03-24,QLD,David Crisafulli,LNP,DemosAU,Various,1006,,,,44,https://theconversation.com/coalitions-primary-vote-plunges-to-record-low-and-one-nation-surges-to-record-high-in-newspoll-268563,Net likeability +16. Leads Miles 35-34 preferred premier
